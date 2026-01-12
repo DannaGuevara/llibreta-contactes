@@ -1,13 +1,152 @@
-body { font-family: sans-serif; margin: 20px; background-color: #f4f4f4; }
-h1 { color: #333; text-align: center; }
-.container { max-width: 500px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
-table { width: 100%; border-collapse: collapse; background: white; margin-top: 20px; }
-th, td { padding: 12px; border: 1px solid #ddd; text-align: left; }
-th { background-color: #007bff; color: white; }
-.btn { display: inline-block; padding: 10px 15px; background: #28a745; color: white; text-decoration: none; border-radius: 4px; }
-.btn-edit { color: #007bff; text-decoration: none; margin-right: 10px; }
-.btn-delete { background: #dc3545; color: white; border: none; padding: 5px 10px; cursor: pointer; border-radius: 4px; }
-form label { display: block; margin-top: 10px; font-weight: bold; }
-form input { width: 95%; padding: 8px; margin-top: 5px; }
-.accions { margin-top: 20px; display: flex; gap: 10px; }
-.btn-save { background: #007bff; color: white; border: none; padding: 10px; cursor: pointer; border-radius: 4px; }
+/* --- ESTIL GENERAL COQUETTE ✨ --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff5f7; /* Rosa pastís molt suau */
+    color: #b36b8a; 
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 2.8rem;
+    color: #ff8da1;
+    text-shadow: 2px 2px white;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #ffaebc;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+/* --- CONFIGURACIÓ DELS BOTONS (CENTRATS) --- */
+.btn, .btn-save, .btn-delete {
+    display: inline-flex;      /* Activa flexbox per centrar el text */
+    justify-content: center;   /* Centra el text horitzontalment */
+    align-items: center;       /* Centra el text verticalment */
+    text-align: center;
+    background-color: #ffb7c5;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(255, 183, 197, 0.4);
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+    min-width: 140px;          /* Amplada mínima perquè es vegin iguals */
+}
+
+.btn:hover, .btn-save:hover {
+    background-color: #ff99aa;
+    transform: scale(1.05);
+}
+
+/* --- LA TAULA 🎀 --- */
+.table-container {
+    width: 95%;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+table {
+    width: 100%;
+    background: white;
+    border-radius: 25px;
+    border-collapse: separate; 
+    border-spacing: 0;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(255, 182, 193, 0.3);
+    border: 2px solid #ffdae0;
+}
+
+th {
+    background-color: #ffdae0;
+    color: #ff6b81;
+    padding: 20px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+td {
+    padding: 18px;
+    text-align: center;
+    color: #b36b8a;
+    border-bottom: 1px solid #fff0f5;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Botons petits dins la taula */
+.btn-edit {
+    color: #ff8da1;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+.btn-delete {
+    background-color: #ffe4e9;
+    color: #ff4d6d;
+    border: 1px solid #ffb7c5;
+    min-width: 80px; /* Més petit per a la taula */
+    padding: 6px 12px;
+}
+
+/* --- FORMULARIS (UN SOTA L'ALTRE) 🧸 --- */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 30px;
+}
+
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(255, 182, 193, 0.3);
+    border: 2px solid #ffdae0;
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-weight: bold;
+    color: #ff8da1;
+    margin-bottom: -10px;
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+input {
+    padding: 12px;
+    border: 2px solid #fff0f5;
+    border-radius: 15px;
+    outline: none;
+    color: #b36b8a;
+}
+
+input:focus {
+    border-color: #ffb7c5;
+}
+
+.accions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}

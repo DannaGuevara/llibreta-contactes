@@ -2,36 +2,43 @@
 <html lang="ca">
 <head>
     <meta charset="UTF-8">
-    <title>Llibreta de Contactes - Principal</title>
+    <title>Benvinguts a la meva Agenda ✨</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-    <header>
-        <h1>Llibreta de Contactes Online.</h1>
+    <header style="text-align: center; padding: 40px 20px;">
+        <div class="decorations"></div>
+        <h1>Benvinguts a la meve agenda online</h1>
+        <p class="subtitle">Un lloc bonic per guardar les meves persones preferides</p>
+        
         <nav>
-            <a href="afegir.html" class="btn"> Afegir Nou Contacte</a>
+            <a href="afegir.html" class="btn"> vull Afegir Nou Contacte</a>
         </nav>
     </header>
 
     <main>
-        <table id="tablaContactes">
-            <thead>
-                <tr>
-                    <th>ID</th>
-                    <th>Nom</th>
-                    <th>Email</th>
-                    <th>Telèfon</th>
-                    <th>Accions</th>
-                </tr>
-            </thead>
-            <tbody id="llista-contactes">
-                </tbody>
-        </table>
+        <div class="table-container">
+            <table id="tablaContactes">
+                <thead>
+                    <tr>
+                        <th>Nº</th>
+                        <th>Nom</th>
+                        <th>Correo</th>
+                        <th>Telefon</th>
+                        <th>Acció</th>
+
+
+                    </tr>
+                </thead>
+                <tbody id="llista-contactes">
+                    </tbody>
+            </table>
+        </div>
     </main>
 
     <script src="script.js"></script>
     <script>
-        // Executar la càrrega inicial en obrir la pàgina principal
+        // Això fa que en carregar la pàgina s'ompli la taula
         window.onload = carregarDadesInicials;
     </script>
 </body>
