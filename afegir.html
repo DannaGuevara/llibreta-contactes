@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Afegir Contacte</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Afegir un Nou Contacte</h1>
+    <div class="container">
+        <form id="form-afegir">
+            <label>Nom:</label>
+            <input type="text" id="nou-nom" placeholder="Ex: Anna Garcia" required>
+            
+            <label>Email:</label>
+            <input type="email" id="nou-email" placeholder="Ex: anna@exemple.com" required>
+            
+            <label>Telèfon:</label>
+            <input type="text" id="nou-telefon" placeholder="Ex: 123456789" required>
+            
+            <div class="accions">
+                <button type="submit" class="btn-save">Registrar Contacte</button>
+                <a href="index.html" class="btn">Cancel·lar</a>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('form-afegir').onsubmit = function(e) {
+            e.preventDefault();
+            afegirContacte();
+        };
+    </script>
+</body>
+</html>

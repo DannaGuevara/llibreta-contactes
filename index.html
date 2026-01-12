@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Llibreta de Contactes - Principal</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Llibreta de Contactes Online.</h1>
+        <nav>
+            <a href="afegir.html" class="btn"> Afegir Nou Contacte</a>
+        </nav>
+    </header>
+
+    <main>
+        <table id="tablaContactes">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nom</th>
+                    <th>Email</th>
+                    <th>Telèfon</th>
+                    <th>Accions</th>
+                </tr>
+            </thead>
+            <tbody id="llista-contactes">
+                </tbody>
+        </table>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // Executar la càrrega inicial en obrir la pàgina principal
+        window.onload = carregarDadesInicials;
+    </script>
+</body>
+</html>

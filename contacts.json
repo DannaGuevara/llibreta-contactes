@@ -1,0 +1,17 @@
+[
+  {"id": 1, "nom": "Anna Garcia", "email": "anna@example.com", "telefon": "123456789"},
+  {"id": 2, "nom": "Pere Martí", "email": "pere@example.com", "telefon": "987654321"},
+  {"id": 3, "nom": "Joan Vila", "email": "joan@test.cat", "telefon": "611223344"},
+  {"id": 4, "nom": "Marta Soler", "email": "marta@empresa.com", "telefon": "655443322"},
+  {"id": 5, "nom": "Carles Puig", "email": "carles@correu.cat", "telefon": "677889900"},
+  {"id": 6, "nom": "Laia Roca", "email": "laia@serveis.com", "telefon": "600112233"},
+  {"id": 7, "nom": "Jordi Mas", "email": "jordi@proves.cat", "telefon": "622334455"},
+  {"id": 8, "nom": "Sílvia Serra", "email": "silvia@webmail.com", "telefon": "633445566"},
+  {"id": 9, "nom": "Marc Font", "email": "marc@pime.cat", "telefon": "644556677"},
+  {"id": 10, "nom": "Elena Bosch", "email": "elena@disseny.com", "telefon": "688776655"},
+  {"id": 11, "nom": "Pau Roig", "email": "pau@estudis.cat", "telefon": "699001122"},
+  {"id": 12, "nom": "Núria Dalmau", "email": "nuria@exemple.cat", "telefon": "610203040"},
+  {"id": 13, "nom": "Albert Costa", "email": "albert@correu.es", "telefon": "620304050"},
+  {"id": 14, "nom": "Cristina Grau", "email": "cristina@digital.cat", "telefon": "630405060"},
+  {"id": 15, "nom": "Oriol Rius", "email": "oriol@tecnic.com", "telefon": "640506070"}
+]
